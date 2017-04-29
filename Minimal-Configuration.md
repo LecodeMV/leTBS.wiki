@@ -1,4 +1,4 @@
-##Minimal Configuration
+## Minimal Configuration
 Insert the plugins in the following order:  
 * LeUtilities  
 * easystar.js
@@ -17,7 +17,7 @@ I suggest you to simply copy/past the **img/LeTBS** folder from the demo.
 Then, copy/paste your actors charset inside **img/LeTBS/Battlers**. Rename them so each file match the actor’s name plus `_idle`. So if your actor’s name is Harold, is sprite should be named `Harold_idle`. 
 Sprite configurations will be explained further but this is a minimal configuration to run properly the system.
 
-##Tag configuration
+## Tag configuration
 The system uses an unique tag to configure the database.
 
     <letbs>
